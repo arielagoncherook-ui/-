@@ -1,16 +1,20 @@
 Use the /morning skill (anthropic-skills:morning) to render my morning brief for today. This is an unattended scheduled run: nobody is watching, so don't ask questions or show connector suggestions.
 
-- Do NOT use the Google Calendar connector: that calendar is not relevant to me. My day comes only from the schedule below.
-- Today's schedule (Sunday 2026-12-13). If today is not 2026-12-13, render a short brief that says there is no saved plan for today, without inventing a schedule.
-  - 10:00 wake up gently (water, open the curtain, light stretching, no phone for 20 min)
-  - 10:30 breakfast
-  - 11:00-12:15 study block 1 (required, 75 min): finish lecture 2 of Topological Methods. Warm-up (10 min), homotopy and homotopy equivalence (30-35 min), isotopy, deformation retract and the hierarchy of equivalences (15-20 min), short explain-back (10-15 min). Save (commit and push) at the end.
-  - 12:15-13:15 cook food (this is also the break: move, no screens)
-  - 13:15-14:30 study block 2 (optional, 75 min): lecture 3, simplicial complexes (simplex, then geometric and abstract complexes). If cooking runs long, do only the simplex part. If there is no energy, skip it.
-  - 14:30-15:00 lunch
-  - 15:00-15:30 get ready and leave for work. After 15:30 I am not available.
-- Draw the terrain from this schedule: the two study blocks are the "meetings" (block 2 as optional/grey), cooking and lunch are calm stretches, and the day ends at 15:30 when I leave for work.
-- Needs attention: block 1 is the one thing that matters today. Resolved: yesterday (12.12) I finished homeomorphism and "continuous bijection that is not a homeomorphism".
+- Do NOT use the Google Calendar connector: that calendar is not relevant to me. My day comes only from my study plans.
+- Where my day comes from, in this order:
+  1. A daily plan for today, if one exists: `study/plans/YYYY-MM-DD.md` in either of my repos (Topological Methods: arielagoncherook-ui/-, Data Compression: arielagoncherook-ui/data-compression).
+  2. Otherwise, today's row in `study/plans/לוז-סמסטר.md` (the same file is in both repos). Block A = Data Compression, B = Topological Methods, C = Computer Vision. Fit the blocks into today's free window from the table at the top of that file.
+  3. If neither repo can be read, use today's free window below with the generic labels "block A / B / C", and say in one line that the detailed plan wasn't available. Don't invent topics.
+- My free hours (Israel time):
+  - Sunday: 10:00-14:00 (3 blocks)
+  - Monday: 10:00-12:00, optionally 13:00-14:00
+  - Tuesday: 20:00-22:00 only (evening; practice and review, no heavy new material)
+  - Wednesday: 15:00-17:00
+  - Thursday: 10:30-12:30 and 14:30-16:00
+  - Friday: 11:00-15:00 (catch-up day)
+  - Saturday: free all day (4 blocks with a long break)
+- Draw the terrain from that window: study blocks are the "meetings", an optional block is grey, and time outside the window is calm. The Data Compression exam is on 2027-01-19. In January, mention how many days are left in the headline only if it is the thing that makes today distinct.
+- Needs attention: the starred block (★) in today's row, any reviews due today in `progress/progress.md` of either repo, and tomorrow's first block as a prep item. Resolved: what was marked ✅ yesterday in the plan files or `handoff.md`.
 - Language: write the brief entirely in Hebrew, with the page set to right-to-left (RTL) and the layout mirrored, as the skill describes.
 - Home timezone: Asia/Jerusalem (Israel time).
 - Publish the finished page as an artifact, then send me a one-line message in Hebrew with SendUserMessage pointing me to it, since I'm not watching the session live.
