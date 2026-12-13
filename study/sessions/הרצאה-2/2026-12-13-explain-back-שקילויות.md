@@ -110,7 +110,7 @@ homotopic = there is a movie (H with time t) from the composition to the identit
 
 ---
 
-# 📋 סיכום ה-explain-back (נעצר ב-14:55 בגלל היציאה לעבודה)
+# 📋 סיכום ה-explain-back (נעצר ב-14:45 בגלל היציאה לעבודה)
 
 ## מה היה טוב
 - **ההגדרה של הומיאומורפיזם:** כל שלושת התנאים היו שם: רציפה, חח"ע ועל, וההופכית רציפה.
